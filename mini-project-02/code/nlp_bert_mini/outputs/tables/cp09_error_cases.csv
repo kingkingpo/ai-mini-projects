@@ -1,0 +1,6 @@
+﻿query_id,question,relevant_doc_id,hit1,recall3,rank,hit1_bert,recall3_bert,rank_bert,hit1_sbert,recall3_sbert,rank_sbert,num_top1_failures
+QV020,소넨이 상을 받았던 해는?,D138,0,0,,0,0,,0,0,,3
+QV047,자바 API를 개발한 회사는 어디인가?,D048,0,0,,0,0,,0,0,4.0,3
+QV014,이순몽 장군의 자택이 설립된 시기는?,D170,1,1,1.0,0,0,,0,0,,2
+QV024,이윤필의 아버지는 누구인가?,D134,0,1,2.0,0,1,3.0,1,1,1.0,2
+QV026,도무라 가즈사쿠가 대표로 있던 단체가 공산당과 결별을 선언했던 시기는?,D029,1,1,1.0,0,1,2.0,0,1,2.0,2

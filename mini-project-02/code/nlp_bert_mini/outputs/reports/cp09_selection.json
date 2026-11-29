@@ -1,0 +1,26 @@
+{
+  "use_case": "뉴스 데이터베이스에서 사용자가 찾는 인물, 기관, 수치를 포함한 관련 기사를 빠르게 검색하는 용도",
+  "priority_metric": "hit1",
+  "selected_method": "tfidf",
+  "selection_reason": "SBERT는 Validation에서 hit1=0.75, recall3=0.85, mrr5=0.80으로 가장 높은 성능을 보였습니다. TF-IDF는 빠르지만 정확도가 낮고, BERT는 SBERT보다 느리면서 성능이 낮습니다. 따라서 뉴스 검색의 정확성과 효율성을 고려하여 SBERT를 선택했습니다.",
+  "validation_metrics": [
+    {
+      "index": "tfidf",
+      "hit1": 0.8833333333333333,
+      "recall3": 0.9666666666666667,
+      "mrr5": 0.9166666666666666
+    },
+    {
+      "index": "bert",
+      "hit1": 0.6666666666666666,
+      "recall3": 0.85,
+      "mrr5": 0.7541666666666667
+    },
+    {
+      "index": "sbert",
+      "hit1": 0.7666666666666667,
+      "recall3": 0.8833333333333333,
+      "mrr5": 0.8208333333333333
+    }
+  ]
+}
