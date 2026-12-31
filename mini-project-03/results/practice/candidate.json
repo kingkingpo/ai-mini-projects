@@ -1,0 +1,32 @@
+{
+  "name": "R2_e3",
+  "epoch": 3,
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0002,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "adapter": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "weights_sha256": "dd36b7fe403c03318d03473df3bf01ce821e3aaa31e32700563feb44417d3a95",
+  "validation_sha256": "04382340fdacdc380aad610075bb402742d3a76613d76634aeb39bbf00e87fce",
+  "measured_peak_gib": 9.349038124084473,
+  "prompt_id": "b0f2dcd05b8125d83163c3388e8a08db78290487ad9773d487fb717a049a3a61",
+  "reason": "검증에서 보안 누락 7/144건(4.86%, 기준 6% 이하), 오경보 13/1,843건(0.71%, 기준 1.2% 이하), 일반 문의 정답 1,797/1,843건(97.50%, 기준 97% 이상), 학습 최대 GPU 9.349GiB(기준 13GiB 이하)로 모든 기준을 충족한 유일한 후보다. R2_e2는 누락이 3건으로 더 적지만 오경보 41건(2.22%)과 일반 정확도 95.88%가 기준에 미달해 제외했다. 다만 누락은 허용치 8건까지 1건만 남았고 2차 에폭별 누락이 23건, 3건, 7건으로 변동이 커 독립 테스트로 확인한다.",
+  "when": "2026-12-31T08:14:23+00:00"
+}

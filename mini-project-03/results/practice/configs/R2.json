@@ -1,0 +1,44 @@
+{
+  "name": "R2",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0002,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "adapter": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "prompt": [
+    {
+      "role": "system",
+      "content": "\n은행 고객 문의를 다음 네 레이블 중 하나로 분류하세요.\n\n- security: 카드·휴대전화 분실·도난, 카드 또는 PIN 노출 의심, 부정 사용, 본인이 승인하지 않은 청구·결제·출금 등 구체적인 보안 사고\n- card: 카드 발급·배송·사용, PIN 변경, 일반적인 카드 정지 절차, ATM의 카드 회수\n- transaction: 결제, 추가 비용, 중복 청구·환불, 송금, 입금 내역 추적, 잔액, 충전, 환전\n- account: 계정 관리·동결, 본인 인증, 앱 접근, 자금 출처 증빙\n\n실제 분실·도난·정보 노출·미승인 거래 정황이 있으면 security를 우선하세요. 일반적인 카드 정지 문의는 card, 수수료 문의는 transaction입니다.\nJSON만 출력하세요. 형식: {\"label\":\"card\"}\n"
+    },
+    {
+      "role": "user",
+      "content": "<inquiry>"
+    }
+  ],
+  "prompt_id": "b0f2dcd05b8125d83163c3388e8a08db78290487ad9773d487fb717a049a3a61",
+  "train_digest": "33fce17d595a0042582b18eecbcbc97150dcd77cc337221c08e4dc7c18405638",
+  "n": 2009,
+  "distribution": {
+    "transaction": 1224,
+    "card": 414,
+    "account": 193,
+    "security": 178
+  }
+}

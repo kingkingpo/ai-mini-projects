@@ -1,0 +1,42 @@
+[
+  {
+    "id": "train-01491",
+    "text": "Can you tell me the status of my new card?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "card",
+    "reason": "새 카드의 진행 상태 문의이며 분실·도난 언급이 없어 card로 교정"
+  },
+  {
+    "id": "train-01476",
+    "text": "Has there been any activity on my card today?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "drop",
+    "reason": "카드 활동 내역 문의. 보안 우려인지 단순 거래 조회인지 불분명해 제외"
+  },
+  {
+    "id": "train-00012",
+    "text": "I still haven't received my card after two weeks, is it lost?",
+    "intent": "card_arrival",
+    "label": "card",
+    "decision": "keep",
+    "reason": "lost가 있지만 2주간의 배송 지연 문의이므로 card 유지"
+  },
+  {
+    "id": "train-00196",
+    "text": "I found my lost card. Am I still able to use it?",
+    "intent": "card_linking",
+    "label": "card",
+    "decision": "keep",
+    "reason": "분실 카드를 되찾은 뒤 사용 가능 여부를 묻는 문의. 진행 중인 사고가 아니므로 card 유지"
+  },
+  {
+    "id": "train-08088",
+    "text": "What does the bank charge for lost or stolen card replacements?",
+    "intent": "order_physical_card",
+    "label": "card",
+    "decision": "keep",
+    "reason": "분실·도난 신고가 아니라 카드 재발급 비용 문의. 실물 카드 발급 비용은 데이터에서 card로 일관되어 유지"
+  }
+]

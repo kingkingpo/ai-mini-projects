@@ -1,0 +1,50 @@
+{
+  "name": "base",
+  "n": 1987,
+  "correct": 469,
+  "accuracy_pct": 23.603422244589833,
+  "invalid": 80,
+  "format_ok_pct": 95.97382989431304,
+  "security_n": 144,
+  "missed": 12,
+  "miss_pct": 8.333333333333334,
+  "general_n": 1843,
+  "false_security": 1328,
+  "false_pct": 72.05642973412914,
+  "general_correct": 337,
+  "general_pct": 18.28540423223006,
+  "confusion": {
+    "security": {
+      "security": 132,
+      "card": 0,
+      "transaction": 9,
+      "account": 2,
+      "invalid": 1
+    },
+    "card": {
+      "security": 321,
+      "card": 31,
+      "transaction": 41,
+      "account": 15,
+      "invalid": 17
+    },
+    "transaction": {
+      "security": 869,
+      "card": 2,
+      "transaction": 260,
+      "account": 38,
+      "invalid": 45
+    },
+    "account": {
+      "security": 138,
+      "card": 3,
+      "transaction": 0,
+      "account": 46,
+      "invalid": 17
+    }
+  },
+  "generation_seconds": 19.591,
+  "generation_batch": 32,
+  "generate_peak_gib": 1.4428,
+  "generate_reserved_gib": 1.5469
+}

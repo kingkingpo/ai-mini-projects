@@ -1,0 +1,16 @@
+{
+  "reference": "R1_e3",
+  "comparison": "R2_e3",
+  "hypothesis": "본인 사용을 부인하는 소액 청구와 PIN 노출 문의가 일반 업무로 표시됐거나 학습에서 빠져 보안 누락이 생겼다. 해당 문항을 security로 교정해 포함하면 보안 누락이 줄 것이다.",
+  "success": "보안 누락 11건 → 8건 이하, 오경보 22건 이하, 일반 문의 정답 1,788건 이상, 최대 GPU 할당량 13GiB 이하",
+  "controls": "모델, 프롬프트, 시드, LoRA와 학습 설정, 총 2,000건을 유지한다. 1차 문항 4건을 교정하고 교정한 후보 9건을 추가하며, 총 건수를 맞추기 위해 일반 문항 9건을 무작위로 제외한다.",
+  "changes": {
+    "added": 9,
+    "removed": 0,
+    "relabeled": 4,
+    "order_changed": true
+  },
+  "settings": {},
+  "train2": "33fce17d595a0042582b18eecbcbc97150dcd77cc337221c08e4dc7c18405638",
+  "distilled": false
+}
